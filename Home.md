@@ -1,5 +1,5 @@
 # A list of my past projects
-
+Here's the overview of a few my past projects and links to the detail pages.
 
 ## [Textserver](textserver)
 A NodeJS + GraphQL web service with ETL for collecting classical text and serving text nodes with GQL queries.
