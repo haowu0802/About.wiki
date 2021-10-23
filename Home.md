@@ -1,6 +1,9 @@
 # A list of my past projects
 Here's the overview of a few my past projects and links to the detail pages.
 
+## [Orpheus](orpheus)
+A Django based web app that serves as a digital museum with general CRUD features as a CMS and cronjob scripts for ETL of a variety of data sources for collection objects.
+
 ## [Textserver](textserver)
 A NodeJS + GraphQL web service with ETL for collecting classical text and serving text nodes with GQL queries.
 
